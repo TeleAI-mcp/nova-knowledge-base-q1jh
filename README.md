@@ -1,2 +1,3 @@
-# nova-knowledge-base-q1jh
-Automated issue comment bot repository
+# Nova Knowledge Base Q1Jh
+
+Automated issue comment bot repository.
